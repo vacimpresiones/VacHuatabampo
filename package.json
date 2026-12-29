@@ -1,0 +1,9 @@
+{
+  "name": "vac-lonas",
+  "private": true,
+  "scripts": {
+    "build": "node vac-impresion/build.mjs",
+    "dev": "npm run build && python3 -m http.server 4352 --bind 127.0.0.1 --directory vac-impresion/dist",
+    "test": "node --check vac-impresion/dist/cotizador.js && node --check vac-impresion/dist/app.js && node --check vac-impresion/dist/fotos.js && node vac-impresion/check.mjs"
+  }
+}

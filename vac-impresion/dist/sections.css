@@ -1,0 +1,197 @@
+/* Guía de cotización */
+.how { background: #f2f6fd }
+.how-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  column-gap: clamp(44px, 7vw, 115px);
+  align-items: center;
+}
+.how-grid::before {
+  content: "";
+  grid-area: 1 / 2 / 5 / 3;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #0b2c6c url("fotos/taller.jpg") center 8% / cover no-repeat;
+  border-radius: 18px;
+}
+.how-grid > div { display: contents }
+.how-grid h2 { align-self: end }
+.how-grid p, .questions p { color: var(--muted); text-wrap: pretty }
+.how-grid > div > p { margin-top: 14px; max-width: 55ch; align-self: start }
+.how-grid .btn { grid-area: 4 / 1; place-self: start }
+.how-grid ol {
+  display: grid;
+  gap: 1.6rem;
+  padding: 0;
+  margin-block: 2.1rem;
+  list-style: none;
+}
+.how-grid li { display: flex; gap: 1.15rem }
+.how-grid li .icon {
+  color: var(--blue);
+  width: 1.8rem;
+  height: 1.8rem;
+  stroke-width: 1.7;
+}
+.how-grid li:last-child .icon { color: var(--green) }
+.how-grid h3 { margin-bottom: .42rem }
+
+/* Preguntas frecuentes */
+.faq {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(36px, 5vw, 80px);
+}
+.faq h2 { text-wrap: balance }
+.faq a { color: var(--blue); font-weight: 680 }
+.faq > div:first-child a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  margin-top: .75rem;
+}
+.faq a:hover, .questions a, footer a:hover { text-decoration: underline; text-underline-offset: 4px }
+.faq > div:first-child { align-self: start; position: sticky; top: calc(var(--header) + 34px) }
+.questions > div + div { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1.5rem }
+.questions h3 { margin-bottom: .65rem; line-height: 1.25; font-size: 1.2rem }
+.questions p { overflow-wrap: anywhere }
+.map-strip { display: grid; grid-template-columns: 1fr 2fr; gap: 35px; align-items: center; margin-bottom: 36px }
+.map-strip iframe { width: 100%; height: 240px; border: none; border-radius: 14px }
+.map-strip p { margin-block: 10px 16px }
+.map-strip a, .bottom-links, .product-actions { display: flex; align-items: center; gap: 12px }
+.bottom-links { flex-wrap: wrap; gap: 12px 25px; font-size: .92rem; margin-bottom: 25px }
+.product-actions { justify-content: space-between; margin-top: auto; width: 100%; flex-wrap: wrap }
+.product-actions a { color: var(--blue); font-size: .94rem; font-weight: 650 }
+.product-actions a:hover { text-decoration: underline }
+@media(max-width:850px) {
+  .faq > div:first-child { position: static }
+  .map-strip { grid-template-columns: 1fr; gap: 22px }
+}
+
+/* Contacto */
+footer { background: #0a1c42; color: #e3ebfc }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.3fr 1fr .72fr;
+  gap: clamp(32px, 4vw, 68px);
+  padding-block: clamp(48px, 5vw, 80px);
+}
+.footer-grid h2, .footer-grid h3 {
+  margin-bottom: 1.15rem;
+  color: white;
+  font-size: 1.24rem;
+  letter-spacing: -.02em;
+}
+.footer-grid address { font-style: normal; max-width: 34ch }
+.footer-grid a {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  min-height: 38px;
+  width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.footer-grid .icon { width: 20px; height: 20px; color: #accaff }
+.footer-grid a:hover, .copyright a:hover { color: white }
+.footer-grid .inline-link { margin-top: .65rem; font-weight: 680 }
+.hours {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  max-width: 17rem;
+  gap: .62rem 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.hours dd { text-align: right }
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  border-top: 1px solid #ffffff33;
+  padding-block: 1.25rem;
+  color: #c2cfe8;
+  font-size: .9rem;
+}
+.copyright a { font-weight: 650; padding-block: .4rem }
+
+@media (max-width: 1100px) {
+  .footer-grid { grid-template-columns: 1fr 1fr }
+}
+@media (max-width: 850px) {
+  .faq { grid-template-columns: minmax(0, 1fr); gap: 20px }
+  .faq > div:first-child a { margin-top: 6px }
+  .how-grid { column-gap: 30px }
+  .how-grid ol { margin-block: 1.6rem; gap: 1.3rem }
+  .how-grid li { gap: .85rem }
+}
+@media (max-width: 720px) {
+  .how-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto }
+  .how-grid::before {
+    grid-area: 5 / 1;
+    aspect-ratio: 16 / 9;
+    background-position: center 5%;
+    margin-top: 2rem;
+    border-radius: 12px;
+  }
+  .how-grid li .icon { width: 1.55rem; height: 1.55rem }
+  .how-grid h3 { font-size: 1.14rem }
+  .questions h3 { font-size: 1.1rem }
+  .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 1.65rem }
+  .footer-grid h2, .footer-grid h3 { margin-bottom: .65rem }
+  .footer-grid a { min-height: 44px }
+  .footer-grid > :last-child { display: flex; flex-wrap: wrap; column-gap: 1.5rem }
+  .footer-grid > :last-child h3 { width: 100% }
+}
+@media (prefers-reduced-motion: reduce) {
+  .how a, .faq a, footer a { transition: none }
+}
+
+
+/* Páginas de servicio */
+.guide-head { background: #05399e; color: white }
+.guide-head > div { display: grid; align-items: center; grid-template-columns: 1.18fr 1fr; gap: 6%; padding-block: clamp(42px,5vw,82px) }
+.guide-head img { width: 100%; aspect-ratio: 1.42; object-fit: cover; border-radius: 18px; display: block }
+.guide h1 { font-size: clamp(2.25rem,4.65vw,4.65rem); line-height: 1.01; margin-block: 24px 21px; font-weight: 800 }
+.guide .crumb { font-weight: 650; text-decoration: underline; text-underline-offset: 4px; font-size: .95rem }
+.guide-head p { font-size: 1.15rem; max-width: 54ch; margin-bottom: 25px }
+.reading { display: grid; grid-template-columns: minmax(0, 790px) minmax(250px, 320px); gap: 7%; justify-content: space-between; align-items: start; padding-block: 66px }
+.reading h2 { margin: 2.5rem 0 1rem; font-size: clamp(1.6rem,2.2vw,2.15rem); line-height: 1.15 }
+.reading article > h2:first-child, .reading article > section:first-child > h2:first-child { margin-top: 0 }
+.reading h3 { margin-block: 1.75rem .6rem; font-size: 1.29rem; line-height: 1.28 }
+.reading p, .reading li { font-size: 1.08rem; line-height: 1.68; color: #394966; margin-bottom: 1rem; overflow-wrap: anywhere }
+.reading ul, .reading ol { padding-left: 24px }
+.reading li::marker { color: var(--blue) }
+.reading table { width: 100%; border-collapse: collapse; margin-block: 24px; text-align: left; font-size: 1rem }
+.reading caption { text-align: left; margin-bottom: 12px; font-weight: 700 }
+.reading th, .reading td { padding: .8rem; border: 1px solid var(--line); overflow-wrap: anywhere }
+.reading th { background: #eff5ff }
+.reading article a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px }
+.reading .credit { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 20px; font-size: .94rem }
+.related { position: sticky; top: calc(var(--header) + 20px); background: #f2f6fd; border-radius: 15px; padding: 25px }
+.related h2 { margin-top: 0; font-size: 1.32rem }
+.related a:not(.btn) { display: block; padding-block: 12px; border-top: 1px solid var(--line); color: var(--blue); font-weight: 640 }
+.related a:hover:not(.btn) { text-decoration: underline }
+.related .btn { margin-top: 17px; width: 100% }
+.examples { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 35px }
+.examples figure { margin: 0 }
+.examples img { display: block; width: 100%; border-radius: 12px; aspect-ratio: 1.2; object-fit: cover }
+.examples figcaption { margin-top: 10px; color: var(--muted); font-size: .94rem }
+@media(max-width: 860px) {
+  .reading, .guide-head > div { grid-template-columns: minmax(0,1fr); gap: 28px; padding-block: 36px }
+  .guide-head img { aspect-ratio: 1.8 }
+  .related { position: static }
+  .reading th, .reading td { padding: .45rem; font-size: .88rem; hyphens: auto }
+  .reading table { table-layout: fixed }
+  .reading p, .reading li { font-size: 1rem }
+  .examples { gap: 12px }
+}
+@media(max-width: 500px) {
+  .location { font-size: clamp(.68rem,2.85vw,.8rem); gap: 5px; letter-spacing: .04em }
+  .pitch { text-wrap: balance }
+  .headline { font-size: clamp(3rem, 15vw, 5rem) }
+}
+

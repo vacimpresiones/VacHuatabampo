@@ -3,3 +3,5 @@
 .env*
 node_modules/
 *.log
+vac-impresion/.openai/
+vac-impresion/originales/
