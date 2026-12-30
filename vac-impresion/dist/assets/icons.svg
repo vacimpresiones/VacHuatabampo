@@ -49,4 +49,9 @@
 <symbol viewBox="0 0 24 24" id="facebook">
   <path fill="currentColor" stroke="none" d="M23 12A11 11 0 1 0 10.28 22.87v-7.69H7.49V12h2.79V9.58c0-2.76 1.64-4.28 4.15-4.28 1.2 0 2.46.21 2.46.21v2.7h-1.38c-1.37 0-1.79.86-1.79 1.72V12h3.05l-.48 3.18h-2.57v7.69A11 11 0 0 0 23 12Z"/>
 </symbol>
+<symbol viewBox="0 0 24 24" id="instagram">
+  <rect x="2" y="2" width="20" height="20" rx="5.5"/>
+  <circle cx="12" cy="12" r="4.5"/>
+  <circle cx="17.7" cy="6.3" r="1.2" fill="currentColor" stroke="none"/>
+</symbol>
 </svg>

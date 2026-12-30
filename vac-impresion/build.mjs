@@ -60,7 +60,7 @@ const business = {
   '@type': 'LocalBusiness', '@id': origin + '/#taller', name:'VAC impresión y diseño',
   alternateName:'VAC Lonas', url:origin + '/', telephone:'+526474040838', email:'vac.impresion@gmail.com',
   image:['taller','lonas','letras'].map(id => origin + '/fotos/' + id + '.jpg'),
-  logo:origin + '/assets/vac.webp', hasMap:map, sameAs:['https://www.facebook.com/vacimpresion/'],
+  logo:origin + '/assets/vac.webp', hasMap:map, sameAs:['https://www.facebook.com/vacimpresion/', 'https://www.instagram.com/vacimpresion/'],
   geo:{ '@type':'GeoCoordinates', latitude:26.8306077, longitude:-109.6406987 },
   address:{ '@type':'PostalAddress', streetAddress:'16 de Septiembre entre 5 de Mayo y Alfredo Karam, Centro Comercial',
     postalCode:'85900', addressLocality:'Huatabampo', addressRegion:'Sonora', addressCountry:'MX' },
