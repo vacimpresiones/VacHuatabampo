@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552">
+  <title>Corte y grabado láser</title>
+  <defs>
+    <linearGradient id="bed" x2="0.25" y2="1"><stop stop-color="#050d20"/><stop offset=".52" stop-color="#1f4264"/><stop offset="1" stop-color="#060d1e"/></linearGradient>
+    <linearGradient id="steel"><stop stop-color="#020a15"/><stop offset=".13" stop-color="#285076"/><stop offset=".23" stop-color="#a9dbf8"/><stop offset=".28" stop-color="#447399"/><stop offset=".46" stop-color="#173857"/><stop offset=".75" stop-color="#050c1c"/><stop offset=".94" stop-color="#345477"/><stop offset="1" stop-color="#020710"/></linearGradient>
+    <linearGradient id="brass"><stop stop-color="#6d2515"/><stop offset=".18" stop-color="#f6843b"/><stop offset=".28" stop-color="#ffe9ad"/><stop offset=".54" stop-color="#b75a24"/><stop offset=".77" stop-color="#511712"/><stop offset="1" stop-color="#ff984d"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2=".5"><stop stop-color="#166086"/><stop offset=".45" stop-color="#103350"/><stop offset=".78" stop-color="#293342"/><stop offset="1" stop-color="#447496"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff"/><stop offset=".08" stop-color="#ffdf95"/><stop offset=".23" stop-color="#ff7720" stop-opacity=".85"/><stop offset="1" stop-color="#ff3500" stop-opacity="0"/></radialGradient>
+    <pattern id="bars" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(58)"><path d="M0 0V40" stroke="#061125" stroke-width="16"/><path d="M9 0V40" stroke="#88cffb" stroke-width="2"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+    <path id="cut" d="M510 310C435 294 284 315 226 366S229 459 390 451 689 387 650 342"/>
+  </defs>
+  <rect width="900" height="552" fill="url(#bed)"/>
+  <g filter="url(#blur)" transform="rotate(-8 440 170)"><path d="M-80 65H970M-80 104H970" stroke="#4f9dda" stroke-width="10"/><path d="M-80 150H970" stroke="#060d1d" stroke-width="56"/><circle cx="133" cy="130" r="16" fill="#ff994b"/><circle cx="184" cy="130" r="13" fill="#ff7136"/></g>
+  <path d="M0 280 900 156V552H0Z" fill="url(#bars)" opacity=".45"/>
+  <path d="M-50 365 725 213 982 351 198 584Z" fill="#0b2339" stroke="#56b5de" stroke-width="5"/>
+  <path d="M-50 347 725 195 982 333 198 566Z" fill="url(#panel)" stroke="#a9e6ff" stroke-width="3"/>
+  <g fill="none" stroke-linejoin="round">
+    <use href="#cut" stroke="#000b18" stroke-width="13"/><use href="#cut" stroke="#9be4ff" stroke-width="3" transform="translate(0 5)"/>
+    <path d="M273 407 398 345 458 371 506 344 581 379 273 407ZM345 372l42-2 12 7 24-20" stroke="#adddf0" stroke-width="6"/>
+    <path d="M546 318Q637 310 686 339M190 411Q131 367 248 326" stroke="#a1dcff" stroke-width="2" opacity=".55"/>
+  </g>
+  <g transform="translate(510)">
+    <path d="M-117-10H117V62L85 93H-85L-117 62Z" fill="url(#steel)"/>
+    <rect x="-99" y="73" width="198" height="54" rx="8" fill="url(#steel)" stroke="#020916" stroke-width="5"/>
+    <path d="M-97 87H97M-97 96H97M-97 105H97M-97 114H97" stroke="#051024" stroke-width="4"/>
+    <path d="M-73 127H73V174L56 189H-56L-73 174Z" fill="url(#steel)"/>
+    <rect x="-80" y="135" width="160" height="14" rx="3" fill="url(#brass)"/>
+    <path d="M-55 187H55V207L17 264H-17L-55 207Z" fill="url(#brass)"/>
+    <path d="M-55 205H55M-17 261H17" stroke="#652717" stroke-width="5"/>
+    <path d="M0 264V310" stroke="#ff3b07" stroke-width="15" filter="url(#blur)"/>
+    <path d="M0 264V310" stroke="#fffaba" stroke-width="4"/>
+  </g>
+  <ellipse cx="510" cy="310" rx="235" ry="115" fill="url(#light)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M503 310Q463 302 396 309" stroke="#ff7427" stroke-width="7"/>
+    <path d="M508 310 322 230M529 308 697 275M516 316 605 371M550 303 760 218M485 307 170 284M497 302 415 240M521 298 572 229M533 315 810 323" stroke="#ff8435" stroke-width="2"/>
+    <path d="M503 309 383 285M517 307 636 292M537 292 626 239M529 318 687 361M500 319 414 359M513 307 710 309M477 285 451 265M739 374 782 387M264 224 295 239M699 235 737 215" stroke="#ffd27b" stroke-width="3"/>
+  </g>
+  <ellipse cx="510" cy="310" rx="79" ry="76" fill="url(#light)"/>
+  <path d="m510 268 5 36 99 6-99 4-5 42-6-42-93-4 93-6Z" fill="#fff"/>
+</svg>
