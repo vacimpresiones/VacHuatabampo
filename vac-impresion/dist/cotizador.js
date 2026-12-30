@@ -30,7 +30,7 @@
     otro: ['otros', 'Otro producto', 'Uso', 'Interior', 'Exterior', 'Ambos'],
     banderas: ['otros', 'Bandera publicitaria', 'Uso', 'Interior', 'Exterior', 'Ambos'],
     coroplast: ['otros', 'Figuras en coroplast', 'Uso', 'Interior', 'Exterior', 'Ambos'],
-    acrilico: ['otros', 'Buzón de acrílico', 'Acabado', 'Transparente', 'De color'],
+    laser: ['otros', 'Corte y grabado láser', 'Servicio', 'Solo corte', 'Solo grabado', 'Corte y grabado'],
   };
 
   function updateDetails() {
