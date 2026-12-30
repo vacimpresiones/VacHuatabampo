@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552">
+  <title>Figuras en coroplast para fiesta</title>
+  <defs>
+    <linearGradient id="wall" x2="1" y2=".75"><stop stop-color="#fff3d9"/><stop offset="1" stop-color="#ecc9ad"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#ddb499"/><stop offset="1" stop-color="#fff0d8"/></linearGradient>
+    <linearGradient id="jade" x2=".4" y2="1"><stop stop-color="#49d4bb"/><stop offset="1" stop-color="#02968c"/></linearGradient>
+    <linearGradient id="orange" x2=".2" y2="1"><stop stop-color="#ff9044"/><stop offset="1" stop-color="#f04438"/></linearGradient>
+    <pattern id="edge" width="5" height="5" patternUnits="userSpaceOnUse"><path fill="#d9cbc1" d="M0 0h5v5H0z"/><path stroke="#ad978a" d="M0 0v5"/></pattern>
+    <filter id="soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="12"/></filter>
+    <path id="three" d="M526 171C551 127 605 117 662 125 757 138 769 236 705 275 791 305 783 434 669 451 594 463 539 438 509 391L573 348C602 390 675 392 675 347 675 322 649 315 596 318V253C647 255 666 245 666 223 666 190 606 187 584 223Z" stroke-linejoin="round"/>
+    <path id="dino" d="M313 286C316 234 281 201 307 146 329 96 408 97 433 146 492 144 508 213 465 234 444 245 418 241 393 238 392 290 449 317 431 395L440 447Q442 467 422 467H367Q351 467 353 445L354 424Q321 432 287 423L278 455Q274 467 261 467H212Q196 466 201 449L213 408C145 408 92 362 87 304Q87 286 101 300C146 342 165 330 215 303Q258 280 313 286Z"/>
+    <path id="star" d="M0-46 14-15 47-13 22 10 29 44 0 26-29 44-22 10-47-13-14-15Z" stroke-linejoin="round"/>
+    <g id="spines"><path d="m151 330 1-34 39 16 11-40 40 18 16-39 36 30 17-34 33 56-163 55Z"/><path d="m325 161-38 16-26 28 41 10-31 24 45 14 20-36Z"/></g>
+    <g id="hat"><path d="m293 151 6-100 80 63Z"/><circle cx="299" cy="51" r="14"/></g>
+    <g id="back" fill="#fff" stroke="white" stroke-width="19" stroke-linejoin="round"><use href="#hat"/><use href="#spines"/><use href="#dino"/></g>
+  </defs>
+  <rect width="900" height="552" fill="url(#wall)"/>
+  <path d="M99 421V258A232 232 0 0 1 563 258V421Z" fill="#9bd5d3"/>
+  <path d="M0 416H900V552H0Z" fill="url(#floor)"/>
+  <g opacity=".31" fill="#784438" filter="url(#soft)"><ellipse cx="348" cy="479" rx="201" ry="20"/><ellipse cx="666" cy="468" rx="155" ry="18"/><use href="#three" x="30" y="4"/><use href="#dino" x="34" y="6"/></g>
+  <g fill="none" stroke-width="9" stroke-linecap="round"><path d="m86 194 9 10m658-113 16-12m-4 181 11 4M210 88l-6 16" stroke="#fb6c47"/><path d="m535 78-6 17m275 70-12 9M69 378l-10 7" stroke="#1b9188"/><path d="m250 214-8-14m224-121 16 12m325 226 10-12" stroke="#ffc12f"/></g>
+  <g transform="translate(166 161) rotate(-15)"><use href="#star" x="4" y="4" fill="#ceb8a5" stroke="#b4a295" stroke-width="18"/><use href="#star" fill="#ffc335" stroke="#fff" stroke-width="16" paint-order="stroke"/><path d="M-19 1-7-3 0-21" fill="none" stroke="#ffdf6b" stroke-width="7" stroke-linecap="round"/></g>
+  <use href="#three" x="7" y="4" fill="url(#edge)" stroke="url(#edge)" stroke-width="22"/>
+  <use href="#three" fill="url(#orange)" stroke="white" stroke-width="22" paint-order="stroke"/>
+  <g fill="#ffe08b"><circle cx="706" cy="202" r="11"/><circle cx="677" cy="276" r="10"/><circle cx="714" cy="352" r="12"/><circle cx="655" cy="412" r="11"/><circle cx="592" cy="406" r="8"/><circle cx="586" cy="163" r="9"/></g>
+  <g transform="translate(7 4)" stroke="url(#edge)" stroke-width="20" stroke-linejoin="round" fill="url(#edge)"><use href="#dino"/><use href="#spines"/><use href="#hat"/></g>
+  <use href="#back"/>
+  <use href="#spines" fill="#ff9142" stroke="#ff9142" stroke-width="8" stroke-linejoin="round"/>
+  <use href="#dino" fill="url(#jade)"/>
+  <path d="M392 235Q373 228 359 244C362 312 420 339 401 402L430 401C452 321 395 294 393 238Z" fill="#ffdf83"/>
+  <g fill="#007d7e"><ellipse cx="268" cy="326" rx="20" ry="14"/><circle cx="219" cy="348" r="11"/><circle cx="309" cy="353" r="9"/><circle cx="255" cy="367" r="6"/></g>
+  <g fill="#ffe9b2"><path d="M208 466q5-25 16 0m4 0q6-25 17 0m-1 0q7-23 18 0M373 466q5-25 16 0m4 0q6-25 17 0m-1 0q7-23 18 0"/></g>
+  <ellipse cx="362" cy="199" rx="18" ry="11" fill="#ff997e"/>
+  <g fill="#103746"><ellipse cx="383" cy="166" rx="10" ry="14"/><circle cx="457" cy="179" r="4"/><circle cx="441" cy="178" r="4"/></g>
+  <circle cx="386" cy="161" r="4" fill="white"/>
+  <path d="M402 201Q421 225 447 203M365 141Q373 133 384 136" stroke="#103746" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <use href="#hat" fill="#f95652"/><path d="m297 82 23-11 13 10-37 17Zm-2 32 52-23 12 10-65 29Z" fill="#ffe17a"/><circle cx="299" cy="51" r="15" fill="#ffb526"/>
+  <g transform="translate(736 425) scale(1.17) rotate(12)"><use href="#star" x="5" y="3" fill="url(#edge)" stroke="url(#edge)" stroke-width="16"/><use href="#star" fill="#ffbf24" stroke="white" stroke-width="15" paint-order="stroke"/><path d="M-19 0-6-3 0-20" stroke="#ffe494" fill="none" stroke-width="6" stroke-linecap="round"/></g>
+</svg>
